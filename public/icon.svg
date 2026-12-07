@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0B1120"/>
+  <rect x="40" y="40" width="432" height="432" rx="72" fill="#111827" stroke="#1E293B" stroke-width="8"/>
+  <path d="M136 144h160l80 80v144a24 24 0 0 1-24 24H160a24 24 0 0 1-24-24V144z" fill="#1E293B" stroke="#3B82F6" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M296 144v80h80" fill="none" stroke="#3B82F6" stroke-width="12" stroke-linejoin="round"/>
+  <rect x="176" y="264" width="160" height="84" rx="12" fill="#2563EB"/>
+  <text x="256" y="322" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" font-size="48" fill="#F8FAFC" letter-spacing="2">BIG</text>
+</svg>

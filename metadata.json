@@ -1,0 +1,6 @@
+{
+  "name": "EA BIG Editor",
+  "description": "Aplikasi mandiri offline untuk membuka, mengedit, dan mengemas ulang file arsip EA (.big).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
